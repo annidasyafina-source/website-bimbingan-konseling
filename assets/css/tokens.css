@@ -1,0 +1,166 @@
+/* Ruang Pulih — Design Tokens, Local Fonts & Cross-Document View Transitions */
+
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  src: url('../fonts/caveat.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: swap;
+  src: url('../fonts/fraunces.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../fonts/fraunces-italic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('../fonts/plus-jakarta-sans.woff2') format('woff2');
+}
+
+@view-transition {
+  navigation: auto;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(root) {
+    animation: vt-out 200ms cubic-bezier(.4, 0, 1, 1) both;
+  }
+  ::view-transition-new(root) {
+    animation: vt-in 280ms cubic-bezier(.22, 1, .36, 1) both;
+  }
+}
+
+@keyframes vt-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes vt-in {
+  from { opacity: 0; translate: 0 8px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+:root {
+  color-scheme: light;
+  --paper: #FBF3E4;
+  --paper-2: #F3E7CF;
+  --sheet: #FFFDF6;
+  --ink: #2B2118;
+  --ink-soft: #5C4A38;
+  --muted: #7A6753;
+  --line: rgba(43, 33, 24, .55);
+  --line-soft: rgba(43, 33, 24, .18);
+  --dot-grid: rgba(43, 33, 24, .18);
+  --border-strong: var(--ink);
+  --border-hover: var(--ink);
+  --tape-border: rgba(43, 33, 24, .28);
+  --hero-mark: color-mix(in srgb, var(--highlight) 72%, transparent);
+  --wash-mix: 38%;
+  --chip-active-bg: color-mix(in srgb, var(--highlight) 38%, var(--sheet));
+  --btn-shadow: 3px 3px 0 rgba(43, 33, 24, .3);
+  --pine: #2F5D50;
+  --pine-deep: #23473D;
+  --clay: #9A3F2C;
+  --uniform: #33566E;
+  --highlight: #E9C46A;
+  --wash-sage: #A8C3A0;
+  --wash-peach: #E4B294;
+  --wash-blue: #A9C6D8;
+  --wash-cream: #EFE3C2;
+  --skin: #F0C49C;
+  --hair: #3A2A1E;
+  --shirt: #FFFDF6;
+  --hijab: #E9E2C8;
+  --accent: var(--pine);
+  --accent-hover: var(--pine-deep);
+  --button: var(--pine);
+  --on-button: #FBF3E4;
+  --ring: rgba(154, 63, 44, .45);
+  --shadow: 3px 4px 0 rgba(43, 33, 24, .14);
+  --shadow-hover: 5px 7px 0 rgba(43, 33, 24, .18);
+  --ok-bg: #DCE8D2;
+  --ok-border: #2F5D50;
+  --ok-ink: #23473D;
+  --no-bg: #F3D9CF;
+  --no-border: #9A3F2C;
+  --no-ink: #6E2A1C;
+  --warn-bg: #F6E7BC;
+  --warn-border: #A67C1B;
+  --warn-ink: #5C4308;
+  --danger: #9A3F2C;
+  --danger-bg: #F3D9CF;
+  --danger-border: #9A3F2C;
+  --display: "Fraunces", Georgia, serif;
+  --sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --hand: "Caveat", cursive;
+  --sketch: 14px 5px 16px 6px / 6px 16px 5px 14px;
+  --sketch-sm: 10px 4px 12px 5px / 5px 12px 4px 10px;
+  --ellipse: 48% 52% 55% 45% / 62% 58% 42% 38%;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #151311;
+  --paper-2: #1C1916;
+  --sheet: #23201C;
+  --ink: #F2E8D5;
+  --ink-soft: #C8BCA6;
+  --muted: #9A8E7A;
+  --line: rgba(242, 232, 213, .22);
+  --line-soft: rgba(242, 232, 213, .1);
+  --dot-grid: rgba(242, 232, 213, .085);
+  --border-strong: rgba(242, 232, 213, .28);
+  --border-hover: rgba(242, 232, 213, .48);
+  --tape-border: rgba(43, 33, 24, .32);
+  --hero-mark: rgba(127, 195, 173, .22);
+  --wash-mix: 16%;
+  --chip-active-bg: color-mix(in srgb, var(--clay) 20%, var(--sheet));
+  --btn-shadow: 0 3px 10px rgba(0, 0, 0, .4);
+  --pine: #7FC3AD;
+  --pine-deep: #96D4BF;
+  --clay: #E49786;
+  --uniform: #8EB6CE;
+  --highlight: #E2BE6B;
+  --wash-sage: #4C6B58;
+  --wash-peach: #8A5E47;
+  --wash-blue: #49697F;
+  --wash-cream: #564B38;
+  --skin: #D9A87E;
+  --hair: #17110C;
+  --shirt: #E8DFC8;
+  --hijab: #6B6248;
+  --button: #7FC3AD;
+  --on-button: #151311;
+  --ring: rgba(228, 151, 134, .42);
+  --shadow: 0 4px 14px rgba(0, 0, 0, .32);
+  --shadow-hover: 0 8px 24px rgba(0, 0, 0, .44);
+  --ok-bg: rgba(127, 195, 173, .16);
+  --ok-border: #7FC3AD;
+  --ok-ink: #CDE8DC;
+  --no-bg: rgba(228, 151, 134, .16);
+  --no-border: #E49786;
+  --no-ink: #F6D2C9;
+  --warn-bg: rgba(226, 190, 107, .16);
+  --warn-border: #E2BE6B;
+  --warn-ink: #F6E3AC;
+  --danger: #E49786;
+  --danger-bg: rgba(228, 151, 134, .16);
+  --danger-border: #E49786;
+}
