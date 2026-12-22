@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Pilih perasaan yang kamu alami, pahami artinya, pelajari 4 langkah mengelola emosi, dan coba latihan napas 4-4-6 di Ruang Pulih.">
+<meta name="theme-color" content="#2F5D50">
+<meta property="og:title" content="Kenali Emosi · Ruang Pulih">
+<meta property="og:description" content="Kenali perasaanmu, baca artinya, dan coba latihan napas 4-4-6 untuk menenangkan diri.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Kenali Emosi · Ruang Pulih</title>
+<script src="assets/js/theme-init.js"></script>
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<g id="nadia" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M79 25 Q103 40 99 80 Q97 104 86 114 Q79 84 77 50 Z" fill="var(--hair)"/>
+  <path d="M22 152 L28 100 Q60 86 92 100 L98 152 Z" fill="var(--shirt)"/>
+  <path d="M33 95 L42 93 L44 152 L33 152 Z" fill="var(--wash-blue)" stroke-width="2.5"/>
+  <path d="M87 95 L78 93 L76 152 L87 152 Z" fill="var(--wash-blue)" stroke-width="2.5"/>
+  <path d="M47 89 L60 105 L73 89 L66 85 L60 94 L54 85 Z" fill="var(--shirt)" stroke-width="2.5"/>
+  <path d="M60 96 L54.5 105 L60 130 L65.5 105 Z" fill="var(--uniform)" stroke-width="2.5"/>
+  <rect x="53" y="72" width="14" height="16" fill="var(--skin)" stroke-width="2.5"/>
+  <ellipse cx="60" cy="48" rx="19" ry="23" fill="var(--skin)"/>
+  <path d="M41 47 Q40 20 60 19 Q80 20 79 47 Q73 30 60 31 Q47 30 41 47 Z" fill="var(--hair)"/>
+  <path d="M74 27 q9-6 14-2 q-3 8-11 8 q-4-2-3-6Z" fill="var(--wash-sage)" stroke="var(--pine)" stroke-width="2"/>
+  <circle cx="53" cy="49" r="1.9" fill="var(--ink)" stroke="none"/>
+  <circle cx="67" cy="49" r="1.9" fill="var(--ink)" stroke="none"/>
+  <path d="M49 43 q4-2 8 0 M63 43 q4-2 8 0 M60 53 q2 3 0 5 M54 61 Q60 66.5 66 61" fill="none" stroke-width="2.5"/>
+  <circle cx="46" cy="57" r="3.4" fill="var(--wash-peach)" stroke="none" opacity=".7"/>
+  <circle cx="74" cy="57" r="3.4" fill="var(--wash-peach)" stroke="none" opacity=".7"/>
+  <ellipse cx="50" cy="143" rx="8" ry="6" fill="var(--skin)" stroke-width="2.5"/>
+  <ellipse cx="70" cy="143" rx="8" ry="6" fill="var(--skin)" stroke-width="2.5"/>
+</g>
+<g id="daun">
+  <path d="M12 22 C4 16 3 7 4 2 C10 1 19 4 21 11 C19 17 16 20 12 22Z" fill="var(--wash-sage)" stroke="var(--pine)" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M7 19 C10 13 14 8 19 5" fill="none" stroke="var(--pine)" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g id="bintang">
+  <path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z" fill="var(--highlight)" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/>
+</g>
+</defs>
+</svg>
+
+<div id="read-progress" aria-hidden="true"><i></i></div>
+<a class="skip" href="#main">Lewati ke isi</a>
+
+<header><div class="masthead">
+  <a class="logo" href="index.html"><svg width="27" height="27" viewBox="0 0 24 24" aria-hidden="true"><use href="#daun"/></svg>Ruang <em>Pulih</em></a>
+  <nav id="nav" aria-label="Navigasi utama">
+    <a href="index.html"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7 9 7V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"/></svg>Beranda</a>
+    <a href="kenali-emosi.html" aria-current="page"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14q4 5 8 0m-8-5h.1m7.8 0h.1"/></svg>Emosi</a>
+    <button type="button" id="nav-toggle" aria-controls="nav-more" aria-expanded="false"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>Lainnya</button>
+    <div id="nav-more">
+      <a href="kenali-diri.html">Kenali diri</a>
+      <a href="artikel.html">Artikel BK</a>
+      <a href="tentang.html">Tentang kami</a>
+    </div>
+    <a href="refleksi.html" class="journal-link"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v16H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm-1 12h15M8 4v12m3-7h5"/></svg>Jurnal</a>
+  </nav>
+  <button type="button" id="theme-toggle" aria-label="Ganti tema"><svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+</div></header>
+
+<main id="main" tabindex="-1">
+  <div class="reading">
+    <div class="page-head">
+      <div>
+        <h1>Kenali <em>Emosi</em></h1>
+        <p class="lead">Kadang rasanya jelas, kadang bercampur. Pilih satu perasaan untuk membaca artinya dan menemukan langkah kecil yang bisa kamu coba.</p>
+      </div>
+      <figure class="illus">
+        <svg viewBox="0 0 480 360" role="img" aria-label="Ilustrasi Nadia memegang kartu wajah, dikelilingi kartu-kartu emosi yang melayang">
+          <g stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <ellipse cx="240" cy="334" rx="180" ry="20" fill="var(--wash-blue)" opacity=".4" stroke-dasharray="7 7" stroke-width="2.5"/>
+            <path d="M150 120 Q96 92 66 104 M330 116 Q388 88 416 102 M156 236 Q104 252 78 240 M326 238 Q380 256 404 242" fill="none" stroke="var(--clay)" stroke-width="2.5" stroke-dasharray="2 8"/>
+          </g>
+          <use href="#nadia" transform="translate(162 116) scale(1.32)"/>
+          <g stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <g transform="rotate(-3 240 282)">
+              <rect x="196" y="240" width="88" height="84" rx="7" fill="var(--sheet)"/>
+              <circle cx="240" cy="278" r="24" fill="var(--wash-peach)" opacity=".55"/>
+              <path d="M228 272 q4-5 8 0 M244 272 q4-5 8 0 M231 286 q9 8 18 0" fill="none" stroke-width="2.6"/>
+            </g>
+            <g class="doodle-float" transform="rotate(-8 66 92)">
+              <rect x="30" y="54" width="72" height="76" rx="7" fill="var(--sheet)"/>
+              <circle cx="66" cy="88" r="20" fill="var(--highlight)" opacity=".55"/>
+              <path d="M56 84 q3.5-4.5 7 0 M69 84 q3.5-4.5 7 0 M58 96 q8 7 16 0" fill="none" stroke-width="2.5"/>
+            </g>
+            <g class="doodle-float-slow" transform="rotate(7 416 90)">
+              <rect x="380" y="52" width="72" height="76" rx="7" fill="var(--sheet)"/>
+              <circle cx="416" cy="86" r="20" fill="var(--wash-blue)" opacity=".6"/>
+              <path d="M404 76 l9 4 M428 76 l-9 4 M407 87 h.1 M425 87 h.1 M407 99 q4.5-5 9 0 q4.5 5 9 0" fill="none" stroke-width="2.5"/>
+            </g>
+            <g class="doodle-float-slow" transform="rotate(6 70 248)">
+              <rect x="34" y="210" width="72" height="76" rx="7" fill="var(--sheet)"/>
+              <circle cx="70" cy="244" r="20" fill="var(--wash-sage)" opacity=".6"/>
+              <path d="M59 240 q4 4.5 8 0 M73 240 q4 4.5 8 0 M63 253 q7 6 14 0" fill="none" stroke-width="2.5"/>
+            </g>
+            <g class="doodle-float" transform="rotate(-6 410 250)">
+              <rect x="374" y="212" width="72" height="76" rx="7" fill="var(--sheet)"/>
+              <circle cx="410" cy="246" r="20" fill="var(--wash-peach)" opacity=".6"/>
+              <path d="M399 240 h.1 M421 240 h.1 M400 258 q10-8 20 0" fill="none" stroke-width="2.5"/>
+              <path d="M427 250 q5 6 5 9 a5 5 0 1 1-10 0 q0-3 5-9" fill="var(--wash-blue)" stroke-width="2.2"/>
+            </g>
+          </g>
+          <g class="doodle-float"><use href="#bintang" transform="translate(112 158) scale(.8)"/></g>
+          <g class="doodle-float-slow"><use href="#daun" transform="translate(340 160) rotate(14) scale(.9)"/></g>
+        </svg>
+        <figcaption>perasaan apa yang datang hari ini?</figcaption>
+      </figure>
+    </div>
+
+    <h2 class="prompt-title">Pilih perasaanmu</h2>
+    <div class="chips" id="emoChips" role="group" aria-label="Pilih emosi"></div>
+
+    <section class="emotion-detail" data-mood="Senang">
+      <div id="emoBox" aria-live="polite"></div>
+      <a id="journal-emotion" class="btn" href="refleksi.html?emosi=Senang">Tulis tentang perasaan ini</a>
+    </section>
+
+    <div class="sec reveal">
+      <h2>Langkah mengelola emosi</h2>
+      <div class="grid steps-grid">
+        <div class="card step-card reveal" style="--reveal-delay:0ms"><span class="step-num">01</span><h3>Sadari</h3><p>Beri nama pada perasaanmu: “Aku sedang cemas.”</p></div>
+        <div class="card step-card reveal" style="--reveal-delay:60ms"><span class="step-num">02</span><h3>Jeda</h3><p>Tarik napas pelan 4 detik, tahan 4 detik, buang 6 detik.</p></div>
+        <div class="card step-card reveal" style="--reveal-delay:120ms"><span class="step-num">03</span><h3>Pahami pemicunya</h3><p>Apa yang terjadi sebelum perasaan ini muncul?</p></div>
+        <div class="card step-card reveal" style="--reveal-delay:180ms"><span class="step-num">04</span><h3>Pilih respons</h3><p>Bercerita, menulis, bergerak, atau istirahat sejenak.</p></div>
+      </div>
+    </div>
+
+    <div class="sec reveal" id="latihan-napas">
+      <h2>Latihan napas 4-4-6</h2>
+      <p>Ikuti lingkaran di bawah ini: tarik napas 4 detik, tahan 4 detik, lalu buang napas 6 detik. Ulangi beberapa putaran sampai tubuh terasa lebih tenang.</p>
+      <div class="breath-wrap">
+        <figure class="illus">
+          <svg viewBox="0 0 400 320" role="img" aria-label="Ilustrasi Rizki duduk bersila bernapas tenang, dikelilingi lingkaran tinta dan daun melayang">
+            <g fill="none" stroke="var(--uniform)" stroke-width="2.5" stroke-dasharray="3 9" stroke-linecap="round">
+              <circle cx="200" cy="158" r="128"/>
+              <circle cx="200" cy="158" r="100" stroke="var(--pine)"/>
+              <circle cx="200" cy="158" r="74" stroke="var(--clay)"/>
+            </g>
+            <g stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M148 268 Q200 236 252 268 Q200 292 148 268Z" fill="var(--uniform)" opacity=".85"/>
+              <path d="M162 262 Q200 282 238 262 M238 262 Q200 282 162 262" fill="none" stroke="var(--paper)" stroke-width="2.5"/>
+              <path d="M162 252 L170 196 Q200 184 230 196 L238 252 Q200 264 162 252Z" fill="var(--shirt)"/>
+              <path d="M186 192 L200 206 L214 192 L207 188 L200 196 L193 188 Z" fill="var(--shirt)" stroke-width="2.5"/>
+              <path d="M200 198 L195 206 L200 226 L205 206 Z" fill="var(--uniform)" stroke-width="2.5"/>
+              <path d="M170 204 Q148 230 152 254 M230 204 Q252 230 248 254" fill="none"/>
+              <ellipse cx="153" cy="258" rx="9" ry="6.5" fill="var(--skin)" stroke-width="2.5"/>
+              <ellipse cx="247" cy="258" rx="9" ry="6.5" fill="var(--skin)" stroke-width="2.5"/>
+              <rect x="190" y="158" width="20" height="26" fill="var(--skin)" stroke-width="2.5"/>
+              <ellipse cx="200" cy="128" rx="30" ry="35" fill="var(--skin)"/>
+              <path d="M170 124 Q171 88 203 87 Q231 88 230 122 Q219 100 188 103 Q176 106 170 124Z" fill="var(--hair)"/>
+              <path d="M181 130 q6 6 12 0 M207 130 q6 6 12 0 M200 136 q3 4 0 7 M191 150 q9 7 18 0" fill="none" stroke-width="2.6"/>
+              <circle cx="180" cy="143" r="5" fill="var(--wash-peach)" stroke="none" opacity=".55"/>
+              <circle cx="220" cy="143" r="5" fill="var(--wash-peach)" stroke="none" opacity=".55"/>
+              <path d="M96 92 q18-12 36-4 M268 88 q18-8 34 4 M84 216 q16 10 34 6 M284 222 q16 4 30-6" fill="none" stroke="var(--pine)" stroke-width="2.6"/>
+            </g>
+            <g class="doodle-float"><use href="#daun" transform="translate(58 128) rotate(-18)"/></g>
+            <g class="doodle-float-slow"><use href="#daun" transform="translate(318 150) rotate(20) scale(.9)"/></g>
+            <g class="doodle-float"><use href="#daun" transform="translate(288 52) rotate(8) scale(.8)"/></g>
+          </svg>
+          <figcaption>tarik… tahan… buang perlahan</figcaption>
+        </figure>
+        <div class="card breath-card">
+          <div class="breath-stage">
+            <svg class="breath-ring" viewBox="0 0 160 160" aria-hidden="true">
+              <circle class="breath-ring-track" cx="80" cy="80" r="68"/>
+              <circle class="breath-ring-fill" cx="80" cy="80" r="68"/>
+            </svg>
+            <div id="breath-circle">
+              <span id="breath-phase" role="status" aria-live="polite">Siap?</span>
+              <span id="breath-count" aria-hidden="true"></span>
+            </div>
+          </div>
+          <p id="breath-cycles" aria-live="polite"></p>
+          <p class="journal-actions">
+            <button type="button" class="btn" id="breath-start">Mulai latihan</button>
+            <button type="button" class="btn alt" id="breath-stop" hidden>Berhenti</button>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer><div>
+  <strong>Ruang <em>Pulih</em></strong>
+  <p>Media edukasi Bimbingan dan Konseling. Untuk konseling pribadi, hubungi guru BK atau konselor kampus.</p>
+  <span class="hand">jaga dirimu baik-baik ya</span>
+  <a href="tentang.html">Tentang kami</a>
+</div></footer>
+
+<button type="button" id="toTop" aria-label="Kembali ke atas">↑</button>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/emotions.js"></script>
+</body>
+</html>

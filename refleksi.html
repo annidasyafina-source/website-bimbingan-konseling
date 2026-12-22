@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Tulis jurnal refleksi pribadi di browser perangkatmu, pantau suasana hati mingguan, dan ikuti kuis edukasi BK di Ruang Pulih.">
+<meta name="theme-color" content="#2F5D50">
+<meta property="og:title" content="Refleksi &amp; Jurnal · Ruang Pulih">
+<meta property="og:description" content="Jurnal pribadi, statistik suasana hati mingguan, dan kuis edukasi Bimbingan dan Konseling.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Refleksi &amp; Jurnal · Ruang Pulih</title>
+<script src="assets/js/theme-init.js"></script>
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<g id="bu-guru" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M22 152 L28 100 Q60 86 92 100 L98 152 Z" fill="var(--wash-sage)"/>
+  <path d="M38 122 q6-7 12-6 q-1 7-8 9 M76 134 q6-7 12-6 q-1 7-8 9 M44 142 q5-6 10-5 q-1 6-7 7" fill="none" stroke="var(--pine)" stroke-width="2"/>
+  <path d="M60 6 C36 6 25 28 27 57 L31 97 Q60 108 89 97 L93 57 C95 28 84 6 60 6 Z" fill="var(--hijab)"/>
+  <ellipse cx="60" cy="48" rx="19" ry="23" fill="var(--skin)"/>
+  <path d="M41 48 Q42 24 60 23 Q78 24 79 48" fill="none" stroke-width="2.5"/>
+  <circle cx="52" cy="48" r="7.5" fill="none" stroke-width="2.5"/>
+  <circle cx="68" cy="48" r="7.5" fill="none" stroke-width="2.5"/>
+  <path d="M59.5 47 Q60 45 60.5 47 M44.5 46 L41 44 M75.5 46 L79 44" fill="none" stroke-width="2.5"/>
+  <circle cx="52" cy="48" r="1.9" fill="var(--ink)" stroke="none"/>
+  <circle cx="68" cy="48" r="1.9" fill="var(--ink)" stroke="none"/>
+  <path d="M60 52 q2 3 0 5 M54 61 Q60 66 66 61" fill="none" stroke-width="2.5"/>
+  <circle cx="46" cy="57" r="3.4" fill="var(--wash-peach)" stroke="none" opacity=".65"/>
+  <circle cx="74" cy="57" r="3.4" fill="var(--wash-peach)" stroke="none" opacity=".65"/>
+  <rect x="16" y="104" width="32" height="14" rx="2" fill="var(--sheet)" stroke-width="2"/>
+  <text x="32" y="114" text-anchor="middle" font-size="6.4" class="svg-sign" stroke="none">GURU BK</text>
+  <ellipse cx="50" cy="143" rx="8" ry="6" fill="var(--skin)" stroke-width="2.5"/>
+  <ellipse cx="70" cy="143" rx="8" ry="6" fill="var(--skin)" stroke-width="2.5"/>
+</g>
+<g id="nadia" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M79 25 Q103 40 99 80 Q97 104 86 114 Q79 84 77 50 Z" fill="var(--hair)"/>
+  <path d="M22 152 L28 100 Q60 86 92 100 L98 152 Z" fill="var(--shirt)"/>
+  <path d="M33 95 L42 93 L44 152 L33 152 Z" fill="var(--wash-blue)" stroke-width="2.5"/>
+  <path d="M87 95 L78 93 L76 152 L87 152 Z" fill="var(--wash-blue)" stroke-width="2.5"/>
+  <path d="M47 89 L60 105 L73 89 L66 85 L60 94 L54 85 Z" fill="var(--shirt)" stroke-width="2.5"/>
+  <path d="M60 96 L54.5 105 L60 130 L65.5 105 Z" fill="var(--uniform)" stroke-width="2.5"/>
+  <rect x="53" y="72" width="14" height="16" fill="var(--skin)" stroke-width="2.5"/>
+  <ellipse cx="60" cy="48" rx="19" ry="23" fill="var(--skin)"/>
+  <path d="M41 47 Q40 20 60 19 Q80 20 79 47 Q73 30 60 31 Q47 30 41 47 Z" fill="var(--hair)"/>
+  <path d="M74 27 q9-6 14-2 q-3 8-11 8 q-4-2-3-6Z" fill="var(--wash-sage)" stroke="var(--pine)" stroke-width="2"/>
+  <circle cx="53" cy="49" r="1.9" fill="var(--ink)" stroke="none"/>
+  <circle cx="67" cy="49" r="1.9" fill="var(--ink)" stroke="none"/>
+  <path d="M49 43 q4-2 8 0 M63 43 q4-2 8 0 M60 53 q2 3 0 5 M54 61 Q60 66.5 66 61" fill="none" stroke-width="2.5"/>
+  <circle cx="46" cy="57" r="3.4" fill="var(--wash-peach)" stroke="none" opacity=".7"/>
+  <circle cx="74" cy="57" r="3.4" fill="var(--wash-peach)" stroke="none" opacity=".7"/>
+  <ellipse cx="50" cy="143" rx="8" ry="6" fill="var(--skin)" stroke-width="2.5"/>
+  <ellipse cx="70" cy="143" rx="8" ry="6" fill="var(--skin)" stroke-width="2.5"/>
+</g>
+<g id="rizki" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M22 152 L28 100 Q60 86 92 100 L98 152 Z" fill="var(--shirt)"/>
+  <path d="M33 93 L46 88 L90 152 L75 152 Z" fill="var(--wash-peach)" stroke-width="2.5"/>
+  <path d="M47 89 L60 105 L73 89 L66 85 L60 94 L54 85 Z" fill="var(--shirt)" stroke-width="2.5"/>
+  <path d="M60 96 L54.5 105 L60 128 L65.5 105 Z" fill="var(--uniform)" stroke-width="2.5"/>
+  <rect x="53" y="72" width="14" height="16" fill="var(--skin)" stroke-width="2.5"/>
+  <ellipse cx="60" cy="48" rx="19" ry="23" fill="var(--skin)"/>
+  <path d="M41 45 Q41 18 62 18 Q80 19 79 43 Q71 28 52 30 Q44 32 41 45 Z" fill="var(--hair)"/>
+  <path d="M52 30 Q58 24 70 25" fill="none" stroke="var(--paper)" stroke-width="2"/>
+  <circle cx="53" cy="49" r="1.9" fill="var(--ink)" stroke="none"/>
+  <circle cx="67" cy="49" r="1.9" fill="var(--ink)" stroke="none"/>
+  <path d="M49 43 q4-2 8 0 M63 43 q4-2 8 0 M60 53 q2 3 0 5 M54 61 Q60 66 66 61" fill="none" stroke-width="2.5"/>
+  <circle cx="46" cy="57" r="3.2" fill="var(--wash-peach)" stroke="none" opacity=".55"/>
+  <circle cx="74" cy="57" r="3.2" fill="var(--wash-peach)" stroke="none" opacity=".55"/>
+  <ellipse cx="50" cy="143" rx="8" ry="6" fill="var(--skin)" stroke-width="2.5"/>
+  <ellipse cx="70" cy="143" rx="8" ry="6" fill="var(--skin)" stroke-width="2.5"/>
+</g>
+<g id="daun">
+  <path d="M12 22 C4 16 3 7 4 2 C10 1 19 4 21 11 C19 17 16 20 12 22Z" fill="var(--wash-sage)" stroke="var(--pine)" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M7 19 C10 13 14 8 19 5" fill="none" stroke="var(--pine)" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g id="bintang">
+  <path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z" fill="var(--highlight)" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/>
+</g>
+</defs>
+</svg>
+
+<div id="read-progress" aria-hidden="true"><i></i></div>
+<a class="skip" href="#main">Lewati ke isi</a>
+
+<header><div class="masthead">
+  <a class="logo" href="index.html"><svg width="27" height="27" viewBox="0 0 24 24" aria-hidden="true"><use href="#daun"/></svg>Ruang <em>Pulih</em></a>
+  <nav id="nav" aria-label="Navigasi utama">
+    <a href="index.html"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10.5 9-7 9 7V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"/></svg>Beranda</a>
+    <a href="kenali-emosi.html"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14q4 5 8 0m-8-5h.1m7.8 0h.1"/></svg>Emosi</a>
+    <button type="button" id="nav-toggle" aria-controls="nav-more" aria-expanded="false"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>Lainnya</button>
+    <div id="nav-more">
+      <a href="kenali-diri.html">Kenali diri</a>
+      <a href="artikel.html">Artikel BK</a>
+      <a href="tentang.html">Tentang kami</a>
+    </div>
+    <a href="refleksi.html" class="journal-link" aria-current="page"><svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v16H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm-1 12h15M8 4v12m3-7h5"/></svg>Jurnal</a>
+  </nav>
+  <button type="button" id="theme-toggle" aria-label="Ganti tema"><svg class="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+</div></header>
+
+<main id="main" tabindex="-1">
+  <div class="reading reading-wide">
+    <div class="page-head">
+      <div>
+        <h1>Refleksi <em>Diri</em></h1>
+        <p class="lead">Luangkan beberapa menit untuk jujur pada dirimu. Tidak ada jawaban benar atau salah.</p>
+      </div>
+      <figure class="illus">
+        <svg viewBox="0 0 480 340" role="img" aria-label="Ilustrasi Nadia menulis jurnal spiral di pojok tenang dekat jendela">
+          <g stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M44 226 V118 Q44 34 116 34 Q188 34 188 118 V226 Z" fill="var(--wash-blue)" opacity=".5"/>
+            <path d="M116 34 V226 M44 134 H188" fill="none" stroke-width="2.5"/>
+            <circle cx="152" cy="80" r="15" fill="var(--highlight)"/>
+            <path d="M36 226 h160" fill="none"/>
+            <path d="M66 226 l4-24 h24 l4 24 Z" fill="var(--clay)" stroke-width="2.5"/>
+            <path d="M82 202 q-2-18-16-24 M82 202 q1-20 11-28 M82 202 q8-15 22-17" fill="none" stroke="var(--pine)" stroke-width="2.8"/>
+            <ellipse cx="252" cy="318" rx="196" ry="18" fill="var(--wash-sage)" opacity=".45" stroke-dasharray="7 7" stroke-width="2.5"/>
+          </g>
+          <use href="#nadia" transform="translate(286 96) scale(1.32)"/>
+          <g stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <g transform="rotate(-3 196 268)">
+              <rect x="104" y="216" width="184" height="106" rx="7" fill="var(--sheet)"/>
+              <path d="M132 216 V322" fill="none" stroke="var(--clay)" stroke-width="2.2"/>
+              <path d="M146 242 h118 M146 264 h118 M146 286 h84" fill="none" stroke="var(--line)" stroke-width="2.2"/>
+              <path d="M146 240 q14-7 28 0 q14 7 28 0 M146 262 q14-7 28 0 q14 7 28 0" fill="none" stroke="var(--uniform)" stroke-width="2.6"/>
+              <g fill="none" stroke-width="2.4">
+                <circle cx="112" cy="232" r="6"/><circle cx="112" cy="254" r="6"/>
+                <circle cx="112" cy="276" r="6"/><circle cx="112" cy="298" r="6"/>
+              </g>
+            </g>
+            <path d="M316 238 L356 198" stroke="var(--highlight)" stroke-width="9"/>
+            <path d="M316 238 L356 198" fill="none" stroke-width="2.5"/>
+            <path d="M356 198 l8-12 4 14 Z" fill="var(--skin)" stroke-width="2.5"/>
+            <path d="M404 286 h34 v26 a8 8 0 0 1-8 8 h-18 a8 8 0 0 1-8-8 Z" fill="var(--wash-peach)" stroke-width="2.5"/>
+            <path d="M438 292 q18 2 14 14 q-3 10-16 8 M414 272 q-5-9 2-16 M428 272 q-5-9 2-16" fill="none" stroke-width="2.5"/>
+          </g>
+          <g class="doodle-float"><use href="#bintang" transform="translate(232 62) scale(.85)"/></g>
+        </svg>
+        <figcaption>pojok tenang untuk menulis</figcaption>
+      </figure>
+    </div>
+
+    <div class="reflection-layout">
+      <section class="card journal-paper">
+        <h3>Jurnal hari ini</h3>
+        <span class="journal-date" aria-hidden="true">hari ini ✎</span>
+        <p class="q">Bagaimana perasaanmu hari ini?</p>
+        <div class="chips" id="moods" role="group" aria-label="Pilih suasana hati"></div>
+        <label class="q" for="j1">Apa yang kamu rasakan dan apa penyebabnya?</label>
+        <textarea id="j1" placeholder="Tulis apa adanya di sini…"></textarea>
+        <label class="q" for="j2">Satu hal kecil yang kamu syukuri hari ini?</label>
+        <textarea id="j2" placeholder="Sekecil apa pun tetap berarti…"></textarea>
+        <label class="q" for="j3">Hal apa yang ingin kamu kembangkan minggu ini?</label>
+        <textarea id="j3" placeholder="Satu langkah kecil yang bisa dicoba…"></textarea>
+        <p class="journal-actions">
+          <button type="button" class="btn" id="saveJ">Simpan jurnal</button>
+          <span id="jmsg" role="status"></span>
+        </p>
+        <p class="src">Jurnal hanya tersimpan di browser perangkat ini dan tidak dikirim ke mana pun. Hindari menulis data pribadi yang sensitif.</p>
+      </section>
+
+      <section class="journal-history">
+        <h2>Catatan sebelumnya</h2>
+        <div id="jlist"></div>
+        <button type="button" class="btn alt" id="clearJ" hidden>Hapus semua catatan</button>
+        <button type="button" class="btn alt" id="exportJ" hidden>Unduh jurnal (.txt)</button>
+      </section>
+    </div>
+
+    <div class="sec reveal" id="mood-stats">
+      <h2>Suasana hatimu minggu ini</h2>
+      <p id="mood-streak"></p>
+      <div id="mood-bars"></div>
+    </div>
+
+    <div class="sec reveal" id="kuis">
+      <h2>Kuis Edukasi</h2>
+      <p>Uji pemahamanmu tentang materi di website ini. Hasilnya bersifat edukatif, bukan diagnosis.</p>
+      <div class="quiz-wrap">
+        <div class="card" id="quiz"></div>
+        <figure class="illus">
+          <svg viewBox="0 0 420 340" role="img" aria-label="Ilustrasi Bu Guru BK memegang kartu tanda tanya, Nadia dan Rizki mengangkat kartu jawaban">
+            <g stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="210" cy="318" rx="182" ry="18" fill="var(--wash-peach)" opacity=".45" stroke-dasharray="7 7" stroke-width="2.5"/>
+              <g class="doodle-float" transform="rotate(-7 66 84)">
+                <rect x="30" y="42" width="72" height="84" rx="7" fill="var(--sheet)"/>
+                <path d="M48 72 h36 M48 90 h26" fill="none" stroke="var(--uniform)" stroke-width="3"/>
+                <path d="M82 104 l7 7 l13-15" fill="none" stroke="var(--pine)" stroke-width="3.5"/>
+              </g>
+              <g class="doodle-float-slow" transform="rotate(7 354 84)">
+                <rect x="318" y="42" width="72" height="84" rx="7" fill="var(--sheet)"/>
+                <path d="M336 72 h36 M336 90 h26" fill="none" stroke="var(--uniform)" stroke-width="3"/>
+                <use href="#bintang" transform="translate(354 96) scale(.85)"/>
+              </g>
+            </g>
+            <use href="#nadia" transform="translate(6 140) scale(1.12)"/>
+            <use href="#rizki" transform="translate(282 140) scale(1.12)"/>
+            <use href="#bu-guru" transform="translate(148 128) scale(1.2)"/>
+            <g stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <g transform="rotate(-2 210 84)">
+                <rect x="172" y="34" width="76" height="96" rx="7" fill="var(--highlight)" opacity=".9"/>
+                <path d="M196 66 a15 15 0 1 1 21 13 q-7 3-7 12" fill="none" stroke-width="5"/>
+                <circle cx="210" cy="108" r="4" fill="var(--ink)" stroke="none"/>
+              </g>
+              <path d="M84 176 L70 128 M336 176 L350 128" fill="none"/>
+            </g>
+          </svg>
+          <figcaption>siapa berani menjawab?</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer><div>
+  <strong>Ruang <em>Pulih</em></strong>
+  <p>Media edukasi Bimbingan dan Konseling. Untuk konseling pribadi, hubungi guru BK atau konselor kampus.</p>
+  <span class="hand">jaga dirimu baik-baik ya</span>
+  <a href="tentang.html">Tentang kami</a>
+</div></footer>
+
+<button type="button" id="toTop" aria-label="Kembali ke atas">↑</button>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/reflection.js"></script>
+</body>
+</html>
